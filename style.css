@@ -1,0 +1,245 @@
+* {
+    /* border: 1px solid black; */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --overlay: rgba(0, 0, 0, 0.36);
+}
+
+body {
+    /* border: 2px solid red; */
+    font-family: system-ui, Segoe UI, Roboto, Arial;
+    /* padding: 2rem; */
+    height: 96vh;
+    /* color: antiquewhite; */
+}
+
+.bg-video {
+    /* border: 2px solid rgb(149, 241, 43); */
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.video-poster {
+    /* width: 100vw;
+    height: 100vh; */
+    /* border: 2px solid rebeccapurple; */
+    position: fixed;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    z-index: -3;
+}
+
+
+.container{
+    position: relative;
+    z-index: 1;
+    /* border: 2px solid red; */
+    align-items: center;
+    height: 90vh;
+    margin: 1.5rem 2rem 2rem 2rem;
+    
+    
+    box-sizing: border-box;
+}
+
+.weather-box{
+    margin-top: 4rem;
+    padding-left: 4rem; 
+    padding-right: 4rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.temp-desc h1{
+    /* height: 4rem; */
+    font-size: 4rem;
+    padding-bottom: .5rem;
+}
+.temp-desc p{
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+
+.weather-body{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* border: 2px solid green; */
+    height: 80vh;
+    color: #fff;
+}
+
+.wind p, .humidity p{
+    padding-top: 2rem;
+    font-size: 1.2rem;
+
+}
+
+.humidity{
+    margin-right: 8rem;
+}
+
+.weather-details{
+    width: 20rem;
+}
+
+.weather-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    /* color: #000; */
+    
+}
+
+.wind-humu{
+    display: flex;
+    justify-content: space-between;
+}
+
+.pressure p, .feels-like p{
+    font-size: 1.8rem;
+    padding-top: 1.3rem;
+}
+.pressure h3, .feels-like h3{
+    font-size: 1.4rem;
+    padding-top: .2rem;
+}
+
+.today-forecast {
+    margin-left: 13rem;
+    margin-right: 13rem;
+    padding-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.today-forecast img{
+    width: 44px;
+}
+
+.today-forecast h5{
+    padding-bottom: .4rem;
+    font-size: .8rem;
+}
+
+.forecast-detail{
+    width: 5.2rem;
+    text-align: center;
+    padding: .5rem;
+    border-radius: .5rem;
+    /* background-color: rgba(238, 238, 238, 0.986); */
+}
+
+.search-box{
+    padding-top: .8rem;
+    padding-left: 24rem;
+    padding-right: 24rem;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.search-box input{
+    border: none;
+    /* padding-right: 10rem; */
+    height: 2.3rem;
+    width: 30rem;
+    font-size: 1rem;
+    text-transform: capitalize;
+    color: #000;
+    background-color: rgba(238, 238, 238, 0.986);
+    padding: 12px 16px;
+    border-radius: .9rem;
+}
+
+.search-box input::placeholder{
+    color: #000;
+}
+
+.search-box button{
+    border: none;
+    width: 2.3rem;
+    height: 2.3rem;
+    background-color: rgba(238, 238, 238, 0.986);
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.search-box button:hover{
+    color: #fff;
+    background-color: #ababab;
+}
+
+.location-not-found{
+    margin-top: 20px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.location-not-found h1{
+    font-size: 20px;
+    color: #6b6b6b;
+    margin-block-end: 15px;
+}
+
+.location-not-found img{
+    width: 30%;
+}
+
+/* .container-2{
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 23%;
+    justify-content: space-between;
+    border-radius: 1.5rem;
+    background-color: rgba(238, 238, 238, 0.986);
+    color: #000;
+} */
+
+/* .day {
+    display: flex;
+    justify-content: inherit;
+    text-align: center;
+    
+}
+
+.day img{
+    width: 50px;
+}
+
+.desc{
+    display: flex;
+}
+
+.day .desc p{
+    display: inline;
+    padding-left: .4rem;
+}
+.day p{
+    padding-top: .8rem;
+} */
+
+/* .overlay {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.45));
+    z-index: 0;
+    pointer-events: none;
+} */
